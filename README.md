@@ -1,4 +1,4 @@
-# 🔐 Folder Encryptor
+# Folder Encryptor
 
 Project gabut encrypt & decrypt folder.
 
